@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+:root {
+  --volt-primary: #00e676;
+  --volt-primary-dark: #00c965;
+  --volt-primary-light: #33eb8f;
+  --volt-secondary: #1a1a2e;
+  --volt-secondary-light: #16213e;
+  --volt-accent: #0f3460;
+  --volt-gray-50: #f8fafc;
+  --volt-gray-100: #f1f5f9;
+  --volt-gray-200: #e2e8f0;
+  --volt-gray-300: #cbd5e1;
+  --volt-gray-400: #94a3b8;
+  --volt-gray-500: #64748b;
+  --volt-gray-600: #475569;
+  --volt-gray-700: #334155;
+  --volt-gray-800: #1e293b;
+  --volt-gray-900: #0f172a;
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-volt-primary: var(--volt-primary);
+  --color-volt-primary-dark: var(--volt-primary-dark);
+  --color-volt-primary-light: var(--volt-primary-light);
+  --color-volt-secondary: var(--volt-secondary);
+  --color-volt-secondary-light: var(--volt-secondary-light);
+  --color-volt-accent: var(--volt-accent);
+  --color-volt-gray-50: var(--volt-gray-50);
+  --color-volt-gray-100: var(--volt-gray-100);
+  --color-volt-gray-200: var(--volt-gray-200);
+  --color-volt-gray-300: var(--volt-gray-300);
+  --color-volt-gray-400: var(--volt-gray-400);
+  --color-volt-gray-500: var(--volt-gray-500);
+  --color-volt-gray-600: var(--volt-gray-600);
+  --color-volt-gray-700: var(--volt-gray-700);
+  --color-volt-gray-800: var(--volt-gray-800);
+  --color-volt-gray-900: var(--volt-gray-900);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-size: 2.25rem;
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  font-size: 1.875rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+}
+
+h6 {
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+  
+  h2 {
+    font-size: 1.875rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
+.btn-primary {
+  background-color: var(--volt-primary);
+  color: var(--volt-secondary);
+  padding: 0.875rem 2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--volt-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 230, 118, 0.3);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--volt-primary);
+  padding: 0.875rem 2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  transition: all 0.3s ease;
+  border: 2px solid var(--volt-primary);
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-secondary:hover {
+  background-color: var(--volt-primary);
+  color: var(--volt-secondary);
+  transform: translateY(-2px);
+}
+
+.card {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+.feature-card {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 1px solid var(--volt-gray-200);
+}
+
+.feature-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 230, 118, 0.15);
+  border-color: var(--volt-primary);
+  transform: translateY(-2px);
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--volt-gray-300);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--volt-primary);
+  box-shadow: 0 0 0 3px rgba(0, 230, 118, 0.1);
+}
+
+.textarea-field {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--volt-gray-300);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.textarea-field:focus {
+  outline: none;
+  border-color: var(--volt-primary);
+  box-shadow: 0 0 0 3px rgba(0, 230, 118, 0.1);
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 0;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 1rem;
+  }
+}
